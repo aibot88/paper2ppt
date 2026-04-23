@@ -68,6 +68,8 @@ This skill includes a full example project under `assets/example-boosting-resour
 - `verification/summary.json`: export summary
 - `boosting-resource-leak-paper2slides-7slides.pptx`: final example deck
 
+It also includes a vendored upstream copy of Paper2Slides under `vendor/Paper2Slides/`.
+
 Use this example as a reference implementation when creating similar discussion-style decks.
 
 ## Publish / Repo Notes
@@ -79,6 +81,8 @@ If the user asks to package or publish this skill, include:
 - `references/`
 - `scripts/`
 - `assets/example-boosting-resource-leak-7slides/`
+- `vendor/Paper2Slides/`
 - `README.md`
+- `LICENSE`
 
 Read [references/publish-notes.md](references/publish-notes.md) before handing the folder off for GitHub publication.

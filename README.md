@@ -18,11 +18,13 @@ It is not optimized for:
 ## What This Skill Includes
 
 - `SKILL.md`: trigger conditions and working instructions for Codex
+- `LICENSE`: root project license inherited from the upstream Paper2Slides MIT license
 - `agents/openai.yaml`: UI metadata
 - `references/workflow.md`: the end-to-end paper-to-PPT workflow
 - `references/publish-notes.md`: what to include when publishing this skill
 - `scripts/build_example_deck.sh`: rerun the bundled example deck
 - `assets/example-boosting-resource-leak-7slides/`: full example source, assets, previews, and output deck
+- `vendor/Paper2Slides/`: vendored upstream HKUDS Paper2Slides source code
 
 ## Workflow Summary
 
@@ -56,8 +58,21 @@ It contains:
 - slide previews
 - the final `.pptx`
 
+## Vendored Upstream Code
+
+The upstream Paper2Slides repository has been copied directly into this project at:
+
+`vendor/Paper2Slides/`
+
+This is a vendored copy of:
+
+- upstream: [HKUDS/Paper2Slides](https://github.com/HKUDS/Paper2Slides)
+- vendored commit: `941695a0564f6d9f4ab1d30f0a502a8af27f4dba`
+
+The upstream repository's own `LICENSE` file is preserved inside the vendored directory, and the root project `LICENSE` follows the same MIT license.
+
 ## Acknowledgement
 
 This skill is adapted from an earlier Hong Kong University slide-generation workflow and further modified using ideas from the open-source [HKUDS/Paper2Slides](https://github.com/HKUDS/Paper2Slides) project.
 
-The current whiteboard-style editable PPTX flow is a modification and extension of that prior foundation, not an original from-scratch workflow. Credit for the upstream Paper2Slides direction belongs to the HKUDS team.
+The current whiteboard-style editable PPTX flow is a modification and extension of that prior foundation, not an original from-scratch workflow. Credit for the upstream Paper2Slides direction belongs to the HKUDS team, and the vendored upstream source code in this repository remains under their MIT license.

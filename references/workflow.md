@@ -23,6 +23,10 @@ Use Paper2Slides when one of these is true:
 
 Do not stop at Paper2Slides when the user needs editable PPTX. Its output is best treated as an upstream planning/reference stage in this skill.
 
+The upstream source is vendored locally at:
+
+`vendor/Paper2Slides/`
+
 ## Default Deck Shape
 
 For standard paper reading:
