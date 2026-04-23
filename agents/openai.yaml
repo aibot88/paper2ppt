@@ -1,0 +1,4 @@
+interface:
+  display_name: "Paper2PPT"
+  short_description: "Turn papers into restrained editable PPT decks, optionally using Paper2Slides upstream."
+  default_prompt: "Use $paper2ppt to read the paper materials, optionally use Paper2Slides as a planning stage, and create a concise editable PPTX in a simple whiteboard discussion style with bullet groups and minimal decoration."
